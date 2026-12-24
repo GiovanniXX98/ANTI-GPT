@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_USER_AGENT} (ClaudeBot|Claude-User|Claude-SearchBot|GPTBot|ChatGPT-User|OAI-SearchBot|Google-Extended|PerplexityBot|Perplexity-User|CCBot) [NC]
+RewriteRule .* - [F,L]
